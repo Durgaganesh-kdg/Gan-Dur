@@ -3,6 +3,7 @@ public class App{
 		int a = 5;
 		int b = 10;
 		System.out.println("The addition is "+(a+b))
+		System.out.println("The subtraction is "+(a-b))
 	}
 }
 
